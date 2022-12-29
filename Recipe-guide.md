@@ -68,6 +68,14 @@ The example above shows a block, but as mentioned this can also be a fluid:
 }
 ```
 
+Instead of block IDs, you may also use block tags such as `#forge:ores`:
+
+```json
+"into": {
+  "block": "#forge:ores"
+},
+```
+
 ## Block below requirement
 
 ```json
@@ -78,6 +86,12 @@ Some recipes (such as the basalt recipe) require that a specific block is undern
 Recipes which do not use this can omit this property.
 
 If specified, the reaction will only happen if the block is below the block where the output would generate.
+
+Instead of block IDs, you may also use block tags such as `#forge:ores`:
+
+```json
+"above_block": "#forge:ores"
+```
 
 ## Output
 
